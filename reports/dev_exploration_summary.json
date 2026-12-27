@@ -1,0 +1,476 @@
+{
+  "split": "dev",
+  "doc_count": 200,
+  "test_values_inspected": false,
+  "manifest_file_sha256": "ba515a61eef5d37428e0af908ac95f9d012602e2838a60825198cc3a2494b19f",
+  "page_counts": {
+    "single_page_docs": 160,
+    "multipage_docs": 40,
+    "total_pages": 303,
+    "distribution": {
+      "1": 160,
+      "2": 19,
+      "3": 6,
+      "4": 4,
+      "5": 6,
+      "6": 1,
+      "7": 2,
+      "8": 1,
+      "13": 1
+    }
+  },
+  "coverage": {
+    "invoice_number": {
+      "chosen": true,
+      "docs": 195,
+      "pct": 97.5,
+      "occurrences": 195,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 0
+    },
+    "invoice_date": {
+      "chosen": true,
+      "docs": 196,
+      "pct": 98.0,
+      "occurrences": 196,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 15
+    },
+    "due_date": {
+      "chosen": true,
+      "docs": 28,
+      "pct": 14.0,
+      "occurrences": 28,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 0
+    },
+    "total_amount": {
+      "chosen": true,
+      "docs": 127,
+      "pct": 63.5,
+      "occurrences": 127,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 5
+    },
+    "total_tax": {
+      "chosen": true,
+      "docs": 40,
+      "pct": 20.0,
+      "occurrences": 40,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 1
+    },
+    "amount_due": {
+      "chosen": false,
+      "docs": 90,
+      "pct": 45.0,
+      "occurrences": 90,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 0
+    },
+    "purchase_order_number": {
+      "chosen": false,
+      "docs": 46,
+      "pct": 23.0,
+      "occurrences": 46,
+      "repeated_docs": 0,
+      "empty_values": 0,
+      "null_keys": 0
+    }
+  },
+  "top_key_cues": {
+    "invoice_number": [
+      {
+        "cue": "INVOICE NO.",
+        "count": 42
+      },
+      {
+        "cue": "INVOICE NUMBER",
+        "count": 24
+      },
+      {
+        "cue": "INVOICE NO",
+        "count": 23
+      },
+      {
+        "cue": "INVOICE NO.:",
+        "count": 21
+      },
+      {
+        "cue": "INVOICE NO:",
+        "count": 18
+      },
+      {
+        "cue": "INVOICE #",
+        "count": 17
+      },
+      {
+        "cue": "INVOICE",
+        "count": 12
+      },
+      {
+        "cue": "INVOICE #:",
+        "count": 9
+      },
+      {
+        "cue": "INVOICE NUMBER:",
+        "count": 8
+      },
+      {
+        "cue": "INVOICE:",
+        "count": 8
+      }
+    ],
+    "invoice_date": [
+      {
+        "cue": "INVOICE DATE",
+        "count": 55
+      },
+      {
+        "cue": "DATE",
+        "count": 46
+      },
+      {
+        "cue": "INVOICE DATE:",
+        "count": 44
+      },
+      {
+        "cue": "DATE:",
+        "count": 22
+      },
+      {
+        "cue": "INVOICE DATE (TAX POINT)",
+        "count": 6
+      },
+      {
+        "cue": "DATE OF INV:",
+        "count": 2
+      },
+      {
+        "cue": "DATE OF INVOICE",
+        "count": 2
+      },
+      {
+        "cue": "DATE :",
+        "count": 1
+      },
+      {
+        "cue": "DATE..",
+        "count": 1
+      },
+      {
+        "cue": "DATED",
+        "count": 1
+      }
+    ],
+    "due_date": [
+      {
+        "cue": "DUE DATE",
+        "count": 8
+      },
+      {
+        "cue": "TERMS NET: DUE",
+        "count": 7
+      },
+      {
+        "cue": "DUE DATE:",
+        "count": 5
+      },
+      {
+        "cue": "PAYMENT DUE DATE",
+        "count": 3
+      },
+      {
+        "cue": "DUE DATE..:",
+        "count": 1
+      },
+      {
+        "cue": "REMIT BY:",
+        "count": 1
+      },
+      {
+        "cue": "DUE DATE :",
+        "count": 1
+      },
+      {
+        "cue": "PAYMENT WAS DUE",
+        "count": 1
+      },
+      {
+        "cue": "DATE DUE",
+        "count": 1
+      }
+    ],
+    "total_amount": [
+      {
+        "cue": "TOTAL",
+        "count": 30
+      },
+      {
+        "cue": "INVOICE TOTAL",
+        "count": 14
+      },
+      {
+        "cue": "AMOUNT",
+        "count": 12
+      },
+      {
+        "cue": "TOTAL INVOICE",
+        "count": 9
+      },
+      {
+        "cue": "PAY THIS AMOUNT",
+        "count": 7
+      },
+      {
+        "cue": "PLEASE PAY THIS AMOUNT",
+        "count": 6
+      },
+      {
+        "cue": "TOTAL:",
+        "count": 5
+      },
+      {
+        "cue": "TOTAL COST",
+        "count": 3
+      },
+      {
+        "cue": "CASH DISCOUNT NOT APPLICABLE PLEASE PAY THIS AMOUNT",
+        "count": 3
+      },
+      {
+        "cue": "GRAND TOTAL",
+        "count": 2
+      }
+    ],
+    "total_tax": [
+      {
+        "cue": "SALES TAX",
+        "count": 17
+      },
+      {
+        "cue": "TAX",
+        "count": 10
+      },
+      {
+        "cue": "SALES TAX:",
+        "count": 2
+      },
+      {
+        "cue": "TAXES",
+        "count": 2
+      },
+      {
+        "cue": "TAX:",
+        "count": 2
+      },
+      {
+        "cue": "DC TAX",
+        "count": 1
+      },
+      {
+        "cue": "SALE TAX",
+        "count": 1
+      },
+      {
+        "cue": "TAX 1",
+        "count": 1
+      },
+      {
+        "cue": "TAX @ 7.3%",
+        "count": 1
+      },
+      {
+        "cue": "TAX TOTAL",
+        "count": 1
+      }
+    ],
+    "amount_due": [
+      {
+        "cue": "TOTAL AMOUNT DUE",
+        "count": 20
+      },
+      {
+        "cue": "TOTAL DUE",
+        "count": 17
+      },
+      {
+        "cue": "AMOUNT DUE",
+        "count": 12
+      },
+      {
+        "cue": "TOTAL AMOUNT DUE:",
+        "count": 7
+      },
+      {
+        "cue": "TOTAL DUE:",
+        "count": 6
+      },
+      {
+        "cue": "AMT DUE",
+        "count": 6
+      },
+      {
+        "cue": "TOTAL AMOUNT DUE UPON RECEIPT:",
+        "count": 3
+      },
+      {
+        "cue": "BALANCE DUE:",
+        "count": 3
+      },
+      {
+        "cue": "NET DUE",
+        "count": 2
+      },
+      {
+        "cue": "BALANCE DUE",
+        "count": 2
+      }
+    ],
+    "purchase_order_number": [
+      {
+        "cue": "PURCHASE ORDER NO.",
+        "count": 9
+      },
+      {
+        "cue": "PURCHASE ORDER NUMBER",
+        "count": 6
+      },
+      {
+        "cue": "P.O. NUMBER:",
+        "count": 4
+      },
+      {
+        "cue": "PURCHASE ORDER",
+        "count": 3
+      },
+      {
+        "cue": "P.O.",
+        "count": 2
+      },
+      {
+        "cue": "CUSTOMER P.O. NUMBER",
+        "count": 2
+      },
+      {
+        "cue": "P.O. NO.",
+        "count": 2
+      },
+      {
+        "cue": "CUSTOMER P.O.",
+        "count": 2
+      },
+      {
+        "cue": "CUSTOMER P.O. #",
+        "count": 1
+      },
+      {
+        "cue": "PURCHASE ORDER:",
+        "count": 1
+      }
+    ]
+  },
+  "date_format_quirks": {
+    "invoice_date": {
+      "patterns": {
+        "MM/DD/YY": 110,
+        "Month DD, YYYY": 38,
+        "DD Month YYYY": 5,
+        "MM/DD/YYYY": 10,
+        "MM-DD-YY": 23,
+        "other": 4,
+        "MM-DD-YYYY": 4,
+        "MM.DD.YY(YY)": 2
+      },
+      "sample_other": [
+        "3 31 80",
+        "8 30 85",
+        "MAR25/85",
+        "October 27. 1977"
+      ]
+    },
+    "due_date": {
+      "patterns": {
+        "MM/DD/YY": 14,
+        "MM-DD-YY": 8,
+        "DD Month YYYY": 1,
+        "other": 1,
+        "MM-DD-YYYY": 1,
+        "Month DD, YYYY": 3
+      },
+      "sample_other": [
+        "APR09/85"
+      ]
+    }
+  },
+  "amount_format_quirks": {
+    "total_amount": {
+      "patterns": {
+        "$#,###.##": 48,
+        "#,###.##": 54,
+        "other": 6,
+        "#.##": 17,
+        "negative_or_credit": 2
+      },
+      "sample_other": [
+        "10.00T",
+        "48.1",
+        "1414.4",
+        "$1, 000.00",
+        "$21, 632.87",
+        "$2, 586.55"
+      ]
+    },
+    "total_tax": {
+      "patterns": {
+        "other": 3,
+        "#,###.##": 37
+      },
+      "sample_other": [
+        ".00",
+        "112.0",
+        "$ .00"
+      ]
+    },
+    "amount_due": {
+      "patterns": {
+        "other": 7,
+        "#,###.##": 42,
+        "$#,###.##": 32,
+        "#.##": 7,
+        "$integer": 1,
+        "integer": 1
+      },
+      "sample_other": [
+        "$3,000.",
+        "$4, 200.00",
+        "1, 458.27",
+        "$2, 975.00",
+        "$1, 300.00",
+        "1 420.02",
+        "$8, 864.47"
+      ]
+    }
+  },
+  "cross_field_same_value_pairs": [
+    {
+      "fields": [
+        "amount_due",
+        "total_amount"
+      ],
+      "docs": 15
+    }
+  ],
+  "invoice_number_shapes": {
+    "digits_only": 123,
+    "alphanumeric_with_sep": 53,
+    "alpha_prefix_digits": 9,
+    "other": 10
+  }
+}

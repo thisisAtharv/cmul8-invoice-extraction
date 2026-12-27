@@ -57,6 +57,15 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
   - **Total pages rendered:** `541` (`74` multi-page documents)
   - **Dimension check (page 1 vs INV-CDIP `image_dims`):** `290/350` exact match; remaining `60/350` differ by **at most 1 pixel** (rounding difference between `pypdfium2` and `poppler` at 200 DPI).
 
+- Created and ran Jupytext percent-format dev-only exploration script `notebooks/01_dev_exploration.py` (strictly 200 dev IDs, zero test IDs/annotations accessed; aggregate stats saved to `reports/dev_exploration_summary.json`).
+  - **Caught & fixed raw INV-CDIP label mismatch** in `artifacts/chosen_fields.json` and `DATA_CONTRACTS.md`: actual raw labels are `total_amount` (not `Total_amount`), `due_date` (not `Due_date`), and `total_tax_amount` (not `Total_tax`).
+  - **Dev coverage (200 docs):** `invoice_date` 196 (98.0%), `invoice_number` 195 (97.5%), `total_amount` 127 (63.5%), `amount_due` 90 (45.0%), `purchase_order_number` 46 (23.0%), `total_tax` 40 (20.0%), `due_date` 28 (14.0%).
+  - **Multi-page (dev):** 160 single-page, 40 multi-page (20%), 303 total dev pages (max 13 pages).
+  - **Repeated/empty values:** 0 repeated occurrences per field within the same doc; 0 empty annotation values; 15 docs share exact text `amount_due == total_amount`.
+  - **Null key labels:** 15 `invoice_date`, 5 `total_amount`, 1 `total_tax` have no explicit key text (pure keyword rules alone will miss some of these).
+  - **Formatting quirks:** historical 2-digit years (`MM/DD/YY`: 110/196 `invoice_date`, 14/28 `due_date` — must map to 19xx, not 20xx), OCR-like spacing (`$1, 000.00`, `MAR25/85`), trailing single decimals (`48.1`, `112.0`), tax suffix (`10.00T`), leading dot (`.00`, `$ .00`).
+  - Kept the 5 locked fields for now; flagged `amount_due` (45.0% dev coverage) as a potential addition to confirm before Step 6.
+
 ### Blockers
 - None currently.
 

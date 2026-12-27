@@ -15,9 +15,9 @@
   "inv_cdip_label_mapping": {
     "Invoice_number": "invoice_number",
     "Invoice_date": "invoice_date",
-    "Due_date": "due_date",
-    "Total_amount": "total_amount",
-    "Total_tax": "total_tax",
+    "due_date": "due_date",
+    "total_amount": "total_amount",
+    "total_tax_amount": "total_tax",
     "amount_due": "amount_due",
     "Purchase_order": "purchase_order_number"
   },

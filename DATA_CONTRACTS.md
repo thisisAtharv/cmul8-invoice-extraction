@@ -10,9 +10,9 @@ Locked in [artifacts/chosen_fields.json](artifacts/chosen_fields.json):
 | --- | --- | --- |
 | `invoice_number` | `Invoice_number` | Invoice identifier string |
 | `invoice_date` | `Invoice_date` | Date issued (`YYYY-MM-DD` when normalized) |
-| `due_date` | `Due_date` | Payment due date (`YYYY-MM-DD` when normalized) |
-| `total_amount` | `Total_amount` | Invoice total amount (decimal string, e.g. `"110.00"`) |
-| `total_tax` | `Total_tax` | Total tax amount (decimal string, e.g. `"10.00"`) |
+| `due_date` | `due_date` | Payment due date (`YYYY-MM-DD` when normalized) |
+| `total_amount` | `total_amount` | Invoice total amount (decimal string, e.g. `"110.00"`) |
+| `total_tax` | `total_tax_amount` | Total tax amount (decimal string, e.g. `"10.00"`) |
 
 *(Note: `amount_due` and `purchase_order_number` are excluded initially and may only be added if 200-doc dev inspection shows strong ground-truth coverage.)*
 
