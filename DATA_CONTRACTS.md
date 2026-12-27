@@ -13,8 +13,9 @@ Locked in [artifacts/chosen_fields.json](artifacts/chosen_fields.json):
 | `due_date` | `due_date` | Payment due date (`YYYY-MM-DD` when normalized) |
 | `total_amount` | `total_amount` | Invoice total amount (decimal string, e.g. `"110.00"`) |
 | `total_tax` | `total_tax_amount` | Total tax amount (decimal string, e.g. `"10.00"`) |
+| `amount_due` | `amount_due` | Amount due (decimal string, e.g. `"110.00"`) |
 
-*(Note: `amount_due` and `purchase_order_number` are excluded initially and may only be added if 200-doc dev inspection shows strong ground-truth coverage.)*
+*(Note: `amount_due` was added after 200-doc dev exploration showed 90/200 = 45.0% coverage. `purchase_order_number` remains excluded at 23.0% dev coverage.)*
 
 ## 2. Coordinate Conventions
 
@@ -36,7 +37,7 @@ Locked in [artifacts/chosen_fields.json](artifacts/chosen_fields.json):
 
 | Format | Schema File | Description |
 | --- | --- | --- |
-| Extraction JSONL | [schemas/extraction_record.schema.json](schemas/extraction_record.schema.json) | One JSON object per line, one record per PDF. Required keys: `id`, `filename`, `fileurl`, `fields`. All 5 chosen fields present as `string` or `null`. Failed documents retained with `status: "failed"` and `error`. |
+| Extraction JSONL | [schemas/extraction_record.schema.json](schemas/extraction_record.schema.json) | One JSON object per line, one record per PDF. Required keys: `id`, `filename`, `fileurl`, `fields`. All 6 chosen fields present as `string` or `null`. Failed documents retained with `status: "failed"` and `error`. |
 | Grounded proposals JSONL | [schemas/grounded_proposal.schema.json](schemas/grounded_proposal.schema.json) | Separate file keeping **all** proposed occurrences with unique `proposal_id`, `doc_id`, `field`, `value`, `page` (1-indexed), `box`, `page_width`, `page_height`, and `model_version`. |
 | Label Studio import JSON | [schemas/label_studio_task.schema.json](schemas/label_studio_task.schema.json) | Import-ready array of tasks with `data` (`doc_id`, `page`, `image`, `fileurl`, `page_width`, `page_height`) and `predictions`. |
 | Label Studio export JSON | [schemas/label_studio_export.schema.json](schemas/label_studio_export.schema.json) | Exported reviewed tasks containing `id`, `data`, and `annotations`. |

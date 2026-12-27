@@ -19,6 +19,7 @@ def _valid_extraction() -> dict:
             "due_date": None,
             "total_amount": None,
             "total_tax": None,
+            "amount_due": "15726.56",
         },
         "status": "ok",
         "error": None,

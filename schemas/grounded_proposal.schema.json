@@ -34,7 +34,8 @@
         "invoice_date",
         "due_date",
         "total_amount",
-        "total_tax"
+        "total_tax",
+        "amount_due"
       ],
       "description": "Normalized target field name matching artifacts/chosen_fields.json."
     },

@@ -66,6 +66,29 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
   - **Formatting quirks:** historical 2-digit years (`MM/DD/YY`: 110/196 `invoice_date`, 14/28 `due_date` — must map to 19xx, not 20xx), OCR-like spacing (`$1, 000.00`, `MAR25/85`), trailing single decimals (`48.1`, `112.0`), tax suffix (`10.00T`), leading dot (`.00`, `$ .00`).
   - Kept the 5 locked fields for now; flagged `amount_due` (45.0% dev coverage) as a potential addition to confirm before Step 6.
 
+- Committed Step 5 (`01d69fd`).
+- Evidence-driven field update: added `amount_due` (**6 fields total**) to `artifacts/chosen_fields.json`, `schemas/`, `DATA_CONTRACTS.md`, and `tests/test_contracts.py` based on 90/200 (45.0%) dev coverage.
+- Installed `rapidocr-onnxruntime==1.4.4` (PP-OCRv4 ONNX models, Apache-2.0, <10M total params, CPU local) and `numpy`.
+- Built `src/normalize.py`, `src/evaluate.py`, `src/ocr_baseline.py`, and `tests/test_evaluate.py` (16/16 tests pass, `ruff` clean).
+- Ran **Step 6 OCR baseline** (`rapidocr_ppocrv4_rules_v1`) on **all 200 dev docs (303 pages)** with raw OCR cached in gitignored `data/raw/ocr_cache_rapidocr/`:
+  - **Runtime:** `1072.09s` (~17m52s on CPU); `attempted=200 completed=200 failed=0 proposals=617`.
+  - **Validation:** `data/dev/baseline_extractions.jsonl` (200 records) and `data/dev/baseline_proposals.jsonl` (617 records) both **VALID**.
+  - **Micro Value-Only:** `P=0.7500 R=0.5148 F1=0.6105` (`TP=348 FP=116 FN=328`)
+  - **Micro Joint (Value + Page + IoU ≥ 0.50):** `P=0.6897 R=0.4734 F1=0.5614` (`TP=320 FP=144 FN=356`)
+  - **Per-field (Val P / R / F1 | Joint F1):**
+    - `invoice_number` (195): `0.6818 / 0.5385 / 0.6017 | 0.5330`
+    - `invoice_date` (196): `0.8906 / 0.5816 / 0.7037 | 0.6481`
+    - `due_date` (28): `0.6190 / 0.4643 / 0.5306 | 0.4490`
+    - `total_amount` (127): `0.6625 / 0.4173 / 0.5121 | 0.4734`
+    - `total_tax` (40): `0.6000 / 0.3000 / 0.4000 | 0.4000`
+    - `amount_due` (90): `0.8361 / 0.5667 / 0.6755 | 0.6623`
+  - **Top failure modes (dev baseline):**
+    - `missed_fn` dominates: 240 docs/field instances (`invoice_date` 69, `total_amount` 63, `invoice_number` 42, `amount_due` 31, `total_tax` 25, `due_date` 10).
+    - `wrong_value`: 53 (`invoice_number` 37, `total_amount` 8).
+    - `near_miss_ocr`: 29 (`invoice_number` 11, `invoice_date` 9, `amount_due` 5, `total_amount` 3, `due_date` 1).
+    - `wrong_box_only` (IoU < 0.50): 28 (`invoice_number` 12, `invoice_date` 9, `total_amount` 4, `due_date` 2, `amount_due` 1).
+    - `spurious_fp`: 28 (`total_amount` 16, `total_tax` 5, `due_date` 3, `amount_due` 2, `invoice_number` 1, `invoice_date` 1).
+
 ### Blockers
 - None currently.
 

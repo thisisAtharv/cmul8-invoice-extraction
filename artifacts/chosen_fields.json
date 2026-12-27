@@ -1,15 +1,15 @@
 {
-  "schema_version": "1.0",
-  "status": "initial_lock",
+  "schema_version": "1.1",
+  "status": "locked_after_dev_exploration",
   "chosen_fields": [
     "invoice_number",
     "invoice_date",
     "due_date",
     "total_amount",
-    "total_tax"
+    "total_tax",
+    "amount_due"
   ],
-  "excluded_for_now": [
-    "amount_due",
+  "excluded_fields": [
     "purchase_order_number"
   ],
   "inv_cdip_label_mapping": {
@@ -21,6 +21,6 @@
     "amount_due": "amount_due",
     "Purchase_order": "purchase_order_number"
   },
-  "rationale": "Start with 5 core invoice fields that represent the minimum required by the assignment and cover the core identity, timing, and financial totals of an invoice. Keeping the initial scope at 5 fields enables cleaner error analysis, faster Label Studio review, and fewer edge cases. amount_due and purchase_order_number may be reconsidered only after inspecting the 200-document development split (never the test split).",
+  "rationale": "Started with 5 core fields (invoice_number, invoice_date, due_date, total_amount, total_tax). Dev-split exploration (200 docs, zero test peeking) revealed amount_due appears in 90/200 (45.0%) dev documents — more than double total_tax (20.0%) and triple due_date (14.0%) — and overlaps exact text with total_amount in 15 dev docs, making disambiguation between total_amount and amount_due a high-value extraction challenge. purchase_order_number remains excluded (23.0% dev coverage).",
   "date_locked": "2026-12-27"
 }

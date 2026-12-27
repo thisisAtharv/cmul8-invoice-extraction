@@ -43,7 +43,8 @@
         "invoice_date",
         "due_date",
         "total_amount",
-        "total_tax"
+        "total_tax",
+        "amount_due"
       ]
     },
     "action": {

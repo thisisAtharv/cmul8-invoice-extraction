@@ -32,7 +32,8 @@
         "invoice_date",
         "due_date",
         "total_amount",
-        "total_tax"
+        "total_tax",
+        "amount_due"
       ],
       "additionalProperties": false,
       "properties": {
@@ -40,7 +41,8 @@
         "invoice_date": { "type": ["string", "null"] },
         "due_date": { "type": ["string", "null"] },
         "total_amount": { "type": ["string", "null"] },
-        "total_tax": { "type": ["string", "null"] }
+        "total_tax": { "type": ["string", "null"] },
+        "amount_due": { "type": ["string", "null"] }
       }
     },
     "status": {
