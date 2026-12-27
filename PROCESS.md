@@ -105,6 +105,17 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
     - `total_tax`: `0.4000 → 0.5169 (+0.1169)` | `0.4000 → 0.4494 (+0.0494)` *(precision dropped `0.6000 → 0.4694` while recall nearly doubled `0.3000 → 0.5750`)*
     - `amount_due`: `0.6755 → 0.7791 (+0.1036)` | `0.6623 → 0.7558 (+0.0935)`
 
+- Committed Step 7 (`624de21`).
+- Built **Step 8 Label Studio integration** (offline; no Label Studio source bundled):
+  - `evidence/label_studio/label_config.xml` (6-field `<RectangleLabels>` + per-region editable `<TextArea>`).
+  - `src/label_studio.py` (`export-tasks` and `diff-review` CLIs; pixel ↔ % coordinate conversion) + `tests/test_label_studio.py` (18/18 pytest tests pass, `ruff` clean).
+  - Generated `evidence/label_studio/tasks_import.json` (10 varied dev docs covering accept, edit_box, edit_value, reject, add missed field, and multi-page) + `evidence/label_studio/subset_manifest.json` + `evidence/label_studio/REVIEW_GUIDE.md`.
+  - Validated: `uv run python -m src.validate ls-import evidence/label_studio/tasks_import.json` → **VALID (10 records)**.
+  - Completed human review in Label Studio UI on 5 tasks (`reviewed_export.json`, **VALID**) and generated `evidence/label_studio/review_changes.jsonl` (**16 audit records, VALID**):
+    - Reviewer actions: `accept: 12`, `edit_box: 2`, `reject: 1`, `add: 1`
+    - 6 captioned screenshots saved under `evidence/label_studio/screenshots/` (`01_fhfy0085_proposals_loaded.png`, `02_fhfy0085_accept.png`, `03_ffpm0094_reject.png`, `04_fgwd0023_edit_box.png`, `05_fspb0030_edit_value.png`, `06_fmjb0108_add_missed.png`).
+  - **Solution freeze:** This commit freezes all extraction code, chosen fields (6 fields), model versions, rules, normalization, and scoring code *before* running any command on the 150-document test split.
+
 ### Blockers
 - None currently.
 

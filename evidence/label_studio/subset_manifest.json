@@ -1,0 +1,163 @@
+[
+  {
+    "doc_id": "fhfy0085",
+    "page_count": 1,
+    "reason": "accept: clean prediction with >=3 extracted fields and zero disagreements",
+    "disagreement_modes": [],
+    "fields_predicted": {
+      "invoice_number": "9900001-IN",
+      "invoice_date": "1999-01-08",
+      "due_date": null,
+      "total_amount": "75000.00",
+      "total_tax": "0.00",
+      "amount_due": null
+    }
+  },
+  {
+    "doc_id": "frkk0024",
+    "page_count": 1,
+    "reason": "accept: clean total_amount + amount_due pair",
+    "disagreement_modes": [],
+    "fields_predicted": {
+      "invoice_number": "03949",
+      "invoice_date": "1999-08-31",
+      "due_date": null,
+      "total_amount": "7990.00",
+      "total_tax": null,
+      "amount_due": "7990.00"
+    }
+  },
+  {
+    "doc_id": "fgwd0023",
+    "page_count": 1,
+    "reason": "edit_box: right value with IoU < 0.50",
+    "disagreement_modes": [
+      "missed_fn",
+      "wrong_box_only"
+    ],
+    "fields_predicted": {
+      "invoice_number": "6316",
+      "invoice_date": "1997-02-01",
+      "due_date": null,
+      "total_amount": null,
+      "total_tax": null,
+      "amount_due": null
+    }
+  },
+  {
+    "doc_id": "fqcm0034",
+    "page_count": 1,
+    "reason": "edit_box: right value with IoU < 0.50",
+    "disagreement_modes": [
+      "missed_fn",
+      "wrong_box_only"
+    ],
+    "fields_predicted": {
+      "invoice_number": "088916007",
+      "invoice_date": null,
+      "due_date": null,
+      "total_amount": "10.00",
+      "total_tax": null,
+      "amount_due": null
+    }
+  },
+  {
+    "doc_id": "fspb0030",
+    "page_count": 4,
+    "reason": "edit_value: near-miss OCR text needing manual value fix",
+    "disagreement_modes": [
+      "missed_fn",
+      "near_miss_ocr",
+      "spurious_fp"
+    ],
+    "fields_predicted": {
+      "invoice_number": "329SI",
+      "invoice_date": null,
+      "due_date": null,
+      "total_amount": "351.30",
+      "total_tax": "21.08",
+      "amount_due": "565.31"
+    }
+  },
+  {
+    "doc_id": "fxxp0137",
+    "page_count": 1,
+    "reason": "edit_value: near-miss OCR text needing manual value fix",
+    "disagreement_modes": [
+      "near_miss_ocr",
+      "spurious_fp",
+      "wrong_field_selection"
+    ],
+    "fields_predicted": {
+      "invoice_number": "002588",
+      "invoice_date": "1993-03-08",
+      "due_date": "1993-03-18",
+      "total_amount": "115870.15",
+      "total_tax": "115870.15",
+      "amount_due": "870.15"
+    }
+  },
+  {
+    "doc_id": "ffpm0094",
+    "page_count": 1,
+    "reason": "reject: spurious_fp proposal to reject/remove",
+    "disagreement_modes": [
+      "spurious_fp"
+    ],
+    "fields_predicted": {
+      "invoice_number": null,
+      "invoice_date": "1999-10-17",
+      "due_date": null,
+      "total_amount": "1533.54",
+      "total_tax": "64.79",
+      "amount_due": null
+    }
+  },
+  {
+    "doc_id": "ffyb0108",
+    "page_count": 1,
+    "reason": "reject: spurious_fp proposal to reject/remove",
+    "disagreement_modes": [
+      "spurious_fp"
+    ],
+    "fields_predicted": {
+      "invoice_number": "9052648",
+      "invoice_date": "1989-06-01",
+      "due_date": null,
+      "total_amount": "20925.00",
+      "total_tax": null,
+      "amount_due": null
+    }
+  },
+  {
+    "doc_id": "fmjb0108",
+    "page_count": 5,
+    "reason": "add: missed field (amount_due, total_amount)",
+    "disagreement_modes": [
+      "missed_fn",
+      "spurious_fp"
+    ],
+    "fields_predicted": {
+      "invoice_number": "2590002",
+      "invoice_date": "1990-04-20",
+      "due_date": null,
+      "total_amount": null,
+      "total_tax": null,
+      "amount_due": "3722.27"
+    }
+  },
+  {
+    "doc_id": "fjmp0115",
+    "page_count": 7,
+    "reason": "multipage: 7-page invoice",
+    "disagreement_modes": [],
+    "fields_predicted": {
+      "invoice_number": "0-903-7",
+      "invoice_date": "1986-10-08",
+      "due_date": null,
+      "total_amount": "1430.66",
+      "total_tax": null,
+      "amount_due": null
+    }
+  }
+]

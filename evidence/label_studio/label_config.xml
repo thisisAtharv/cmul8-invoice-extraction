@@ -1,0 +1,23 @@
+<View>
+  <Header value="CMUL8 Invoice Review — Accept, Reject, Edit Value/Box, or Add Missed Fields"/>
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false"/>
+
+  <RectangleLabels name="label" toName="image" strokeWidth="2">
+    <Label value="invoice_number" background="#2563EB"/>
+    <Label value="invoice_date" background="#059669"/>
+    <Label value="due_date" background="#7C3AED"/>
+    <Label value="total_amount" background="#DC2626"/>
+    <Label value="total_tax" background="#D97706"/>
+    <Label value="amount_due" background="#0891B2"/>
+  </RectangleLabels>
+
+  <TextArea
+    name="value"
+    toName="image"
+    perRegion="true"
+    editable="true"
+    maxSubmissions="1"
+    rows="1"
+    placeholder="Normalized or corrected field value"
+  />
+</View>

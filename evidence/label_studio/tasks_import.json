@@ -1,0 +1,1304 @@
+[
+  {
+    "data": {
+      "doc_id": "fhfy0085",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fhfy0085/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fhfy0085",
+      "page_width": 1692,
+      "page_height": 2245
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.99,
+        "result": [
+          {
+            "id": "fhfy0085_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 65.8274,
+              "y": 26.3118,
+              "width": 10.1064,
+              "height": 1.461,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 65.8274,
+              "y": 26.3118,
+              "width": 10.1064,
+              "height": 1.461,
+              "text": [
+                "9900001-IN"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_invoice_date_003",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 65.8274,
+              "y": 27.7238,
+              "width": 8.2388,
+              "height": 1.51,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_invoice_date_003",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 65.8274,
+              "y": 27.7238,
+              "width": 8.2388,
+              "height": 1.51,
+              "text": [
+                "1999-01-08"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_total_amount_005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 64.1608,
+              "y": 82.0579,
+              "width": 9.2435,
+              "height": 1.51,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_total_amount_005",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 64.1608,
+              "y": 82.0579,
+              "width": 9.2435,
+              "height": 1.51,
+              "text": [
+                "75000.00"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_total_tax_006",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 70.1478,
+              "y": 77.9243,
+              "width": 3.3865,
+              "height": 1.51,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "fhfy0085_total_tax_006",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 70.1478,
+              "y": 77.9243,
+              "width": 3.3865,
+              "height": 1.51,
+              "text": [
+                "0.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "frkk0024",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/frkk0024/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/frkk0024",
+      "page_width": 1692,
+      "page_height": 2112
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.9506,
+        "result": [
+          {
+            "id": "frkk0024_invoice_number_002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 78.292,
+              "y": 20.4119,
+              "width": 4.208,
+              "height": 1.3636,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_invoice_number_002",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 78.292,
+              "y": 20.4119,
+              "width": 4.208,
+              "height": 1.3636,
+              "text": [
+                "03949"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_invoice_date_003",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 72.76,
+              "y": 22.983,
+              "width": 11.7376,
+              "height": 1.6146,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_invoice_date_003",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 72.76,
+              "y": 22.983,
+              "width": 11.7376,
+              "height": 1.6146,
+              "text": [
+                "1999-08-31"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_total_amount_004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 75.6265,
+              "y": 45.464,
+              "width": 6.1879,
+              "height": 1.411,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_total_amount_004",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 75.6265,
+              "y": 45.464,
+              "width": 6.1879,
+              "height": 1.411,
+              "text": [
+                "7990.00"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_amount_due_005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 73.1265,
+              "y": 85.4356,
+              "width": 8.4338,
+              "height": 1.7093,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "frkk0024_amount_due_005",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2112,
+            "value": {
+              "x": 73.1265,
+              "y": 85.4356,
+              "width": 8.4338,
+              "height": 1.7093,
+              "text": [
+                "7990.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "fgwd0023",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fgwd0023/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fgwd0023",
+      "page_width": 1695,
+      "page_height": 2156
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.99,
+        "result": [
+          {
+            "id": "fgwd0023_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1695,
+            "original_height": 2156,
+            "value": {
+              "x": 61.8112,
+              "y": 3.3256,
+              "width": 4.5133,
+              "height": 1.8135,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fgwd0023_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1695,
+            "original_height": 2156,
+            "value": {
+              "x": 61.8112,
+              "y": 3.3256,
+              "width": 4.5133,
+              "height": 1.8135,
+              "text": [
+                "6316"
+              ]
+            }
+          },
+          {
+            "id": "fgwd0023_invoice_date_002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1695,
+            "original_height": 2156,
+            "value": {
+              "x": 61.8525,
+              "y": 27.166,
+              "width": 16.9735,
+              "height": 2.0176,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "fgwd0023_invoice_date_002",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1695,
+            "original_height": 2156,
+            "value": {
+              "x": 61.8525,
+              "y": 27.166,
+              "width": 16.9735,
+              "height": 2.0176,
+              "text": [
+                "1997-02-01"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "fqcm0034",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fqcm0034/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fqcm0034",
+      "page_width": 2495,
+      "page_height": 3225
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.8663,
+        "result": [
+          {
+            "id": "fqcm0034_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2495,
+            "original_height": 3225,
+            "value": {
+              "x": 62.8257,
+              "y": 13.7085,
+              "width": 8.5932,
+              "height": 1.2093,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fqcm0034_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2495,
+            "original_height": 3225,
+            "value": {
+              "x": 62.8257,
+              "y": 13.7085,
+              "width": 8.5932,
+              "height": 1.2093,
+              "text": [
+                "088916007"
+              ]
+            }
+          },
+          {
+            "id": "fqcm0034_total_amount_002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2495,
+            "original_height": 3225,
+            "value": {
+              "x": 81.7715,
+              "y": 44.1519,
+              "width": 5.988,
+              "height": 1.3612,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "fqcm0034_total_amount_002",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2495,
+            "original_height": 3225,
+            "value": {
+              "x": 81.7715,
+              "y": 44.1519,
+              "width": 5.988,
+              "height": 1.3612,
+              "text": [
+                "10.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "fspb0030",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fspb0030/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fspb0030",
+      "page_width": 2500,
+      "page_height": 3229
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.8936,
+        "result": [
+          {
+            "id": "fspb0030_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 75.456,
+              "y": 2.8213,
+              "width": 7.684,
+              "height": 2.0688,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 75.456,
+              "y": 2.8213,
+              "width": 7.684,
+              "height": 2.0688,
+              "text": [
+                "329SI"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_total_amount_005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 81.248,
+              "y": 38.5073,
+              "width": 5.992,
+              "height": 1.4122,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_total_amount_005",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 81.248,
+              "y": 38.5073,
+              "width": 5.992,
+              "height": 1.4122,
+              "text": [
+                "351.30"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_total_tax_008",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 82.552,
+              "y": 69.5571,
+              "width": 5.208,
+              "height": 1.4091,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_total_tax_008",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 82.552,
+              "y": 69.5571,
+              "width": 5.208,
+              "height": 1.4091,
+              "text": [
+                "21.08"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_amount_due_012",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 81.64,
+              "y": 76.2094,
+              "width": 6.056,
+              "height": 1.4122,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "fspb0030_amount_due_012",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 2500,
+            "original_height": 3229,
+            "value": {
+              "x": 81.64,
+              "y": 76.2094,
+              "width": 6.056,
+              "height": 1.4122,
+              "text": [
+                "565.31"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "fxxp0137",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fxxp0137/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fxxp0137",
+      "page_width": 1600,
+      "page_height": 2100
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.8738,
+        "result": [
+          {
+            "id": "fxxp0137_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 65.9062,
+              "y": 19.5571,
+              "width": 7.0125,
+              "height": 1.3095,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 65.9062,
+              "y": 19.5571,
+              "width": 7.0125,
+              "height": 1.3095,
+              "text": [
+                "002588"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_invoice_date_002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 65.375,
+              "y": 22.3286,
+              "width": 9.8187,
+              "height": 1.4095,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_invoice_date_002",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 65.375,
+              "y": 22.3286,
+              "width": 9.8187,
+              "height": 1.4095,
+              "text": [
+                "1993-03-08"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_due_date_003",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 18.025,
+              "y": 40.6762,
+              "width": 9.5125,
+              "height": 1.4095,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_due_date_003",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 18.025,
+              "y": 40.6762,
+              "width": 9.5125,
+              "height": 1.4095,
+              "text": [
+                "1993-03-18"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_total_amount_004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 80.5312,
+              "y": 50.5048,
+              "width": 11.3312,
+              "height": 1.3619,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_total_amount_004",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 80.5312,
+              "y": 50.5048,
+              "width": 11.3312,
+              "height": 1.3619,
+              "text": [
+                "115870.15"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_total_tax_005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 80.5312,
+              "y": 50.5048,
+              "width": 11.3312,
+              "height": 1.3619,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_total_tax_005",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 80.5312,
+              "y": 50.5048,
+              "width": 11.3312,
+              "height": 1.3619,
+              "text": [
+                "115870.15"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_amount_due_006",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 85.1312,
+              "y": 53.3762,
+              "width": 6.7938,
+              "height": 1.3619,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "fxxp0137_amount_due_006",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1600,
+            "original_height": 2100,
+            "value": {
+              "x": 85.1312,
+              "y": 53.3762,
+              "width": 6.7938,
+              "height": 1.3619,
+              "text": [
+                "870.15"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "ffpm0094",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/ffpm0094/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/ffpm0094",
+      "page_width": 1692,
+      "page_height": 2245
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.8,
+        "result": [
+          {
+            "id": "ffpm0094_invoice_date_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 46.9149,
+              "y": 22.5301,
+              "width": 11.1939,
+              "height": 1.363,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "ffpm0094_invoice_date_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 46.9149,
+              "y": 22.5301,
+              "width": 11.1939,
+              "height": 1.363,
+              "text": [
+                "1999-10-17"
+              ]
+            }
+          },
+          {
+            "id": "ffpm0094_total_amount_002",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 82.3818,
+              "y": 77.4209,
+              "width": 7.9787,
+              "height": 1.6615,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "ffpm0094_total_amount_002",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 82.3818,
+              "y": 77.4209,
+              "width": 7.9787,
+              "height": 1.6615,
+              "text": [
+                "1533.54"
+              ]
+            }
+          },
+          {
+            "id": "ffpm0094_total_tax_003",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 84.8404,
+              "y": 70.9666,
+              "width": 5.5851,
+              "height": 1.412,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "ffpm0094_total_tax_003",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1692,
+            "original_height": 2245,
+            "value": {
+              "x": 84.8404,
+              "y": 70.9666,
+              "width": 5.5851,
+              "height": 1.412,
+              "text": [
+                "64.79"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "ffyb0108",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/ffyb0108/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/ffyb0108",
+      "page_width": 1706,
+      "page_height": 2209
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.9358,
+        "result": [
+          {
+            "id": "ffyb0108_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 77.4091,
+              "y": 15.7764,
+              "width": 8.3998,
+              "height": 1.4622,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "ffyb0108_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 77.4091,
+              "y": 15.7764,
+              "width": 8.3998,
+              "height": 1.4622,
+              "text": [
+                "9052648"
+              ]
+            }
+          },
+          {
+            "id": "ffyb0108_invoice_date_003",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 67.837,
+              "y": 15.8262,
+              "width": 9.1149,
+              "height": 1.3128,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "ffyb0108_invoice_date_003",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 67.837,
+              "y": 15.8262,
+              "width": 9.1149,
+              "height": 1.3128,
+              "text": [
+                "1989-06-01"
+              ]
+            }
+          },
+          {
+            "id": "ffyb0108_total_amount_004",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 81.1196,
+              "y": 45.6632,
+              "width": 9.2438,
+              "height": 1.7157,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "ffyb0108_total_amount_004",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 81.1196,
+              "y": 45.6632,
+              "width": 9.2438,
+              "height": 1.7157,
+              "text": [
+                "20925.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "fmjb0108",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fmjb0108/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fmjb0108",
+      "page_width": 1706,
+      "page_height": 2209
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.99,
+        "result": [
+          {
+            "id": "fmjb0108_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 80.34,
+              "y": 13.6578,
+              "width": 7.8781,
+              "height": 1.2132,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fmjb0108_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 80.34,
+              "y": 13.6578,
+              "width": 7.8781,
+              "height": 1.2132,
+              "text": [
+                "2590002"
+              ]
+            }
+          },
+          {
+            "id": "fmjb0108_invoice_date_005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 80.34,
+              "y": 15.0204,
+              "width": 8.9801,
+              "height": 1.3626,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "fmjb0108_invoice_date_005",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2209,
+            "value": {
+              "x": 80.34,
+              "y": 15.0204,
+              "width": 8.9801,
+              "height": 1.3626,
+              "text": [
+                "1990-04-20"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "doc_id": "fjmp0115",
+      "page": 1,
+      "image": "/data/local-files/?d=rendered/fjmp0115/page_001.png",
+      "fileurl": "https://www.industrydocuments.ucsf.edu/docs/fjmp0115",
+      "page_width": 1706,
+      "page_height": 2212
+    },
+    "predictions": [
+      {
+        "model_version": "rapidocr_ppocrv4_improved_v1",
+        "score": 0.7885,
+        "result": [
+          {
+            "id": "fjmp0115_invoice_number_001",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2212,
+            "value": {
+              "x": 66.6706,
+              "y": 38.4584,
+              "width": 6.6999,
+              "height": 1.7134,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "fjmp0115_invoice_number_001",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2212,
+            "value": {
+              "x": 66.6706,
+              "y": 38.4584,
+              "width": 6.6999,
+              "height": 1.7134,
+              "text": [
+                "0-903-7"
+              ]
+            }
+          },
+          {
+            "id": "fjmp0115_invoice_date_005",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2212,
+            "value": {
+              "x": 54.2321,
+              "y": 21.7722,
+              "width": 15.17,
+              "height": 1.6637,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "fjmp0115_invoice_date_005",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2212,
+            "value": {
+              "x": 54.2321,
+              "y": 21.7722,
+              "width": 15.17,
+              "height": 1.6637,
+              "text": [
+                "1986-10-08"
+              ]
+            }
+          },
+          {
+            "id": "fjmp0115_total_amount_007",
+            "from_name": "label",
+            "to_name": "image",
+            "type": "rectanglelabels",
+            "original_width": 1706,
+            "original_height": 2212,
+            "value": {
+              "x": 75.5862,
+              "y": 70.5154,
+              "width": 9.1794,
+              "height": 1.5597,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "fjmp0115_total_amount_007",
+            "from_name": "value",
+            "to_name": "image",
+            "type": "textarea",
+            "original_width": 1706,
+            "original_height": 2212,
+            "value": {
+              "x": 75.5862,
+              "y": 70.5154,
+              "width": 9.1794,
+              "height": 1.5597,
+              "text": [
+                "1430.66"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
