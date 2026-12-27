@@ -1,17 +1,24 @@
-# 15-Minute Zoom Demonstration Outline
+# Demonstration Video & Walkthrough Outline
 
-- **Recording link:** `<PASTE ACCESSIBLE ZOOM RECORDING LINK HERE>`
-- **Format reminder:** Record with **both camera and shared screen visible**. Navigate the actual repository, files, and outputs — do **not** read from a prepared script.
+- **Recording link:** https://drive.google.com/file/d/1jvTfjP0zbeHFB9Z3A6ol5-m3E2eMZkRC/view?usp=sharing
+- **Duration:** `12:03`
+- **Format:** Desktop screen share + webcam visible.
+- **Note:** Verify the Google Drive sharing permission is set to **"Anyone with the link can view"** before submitting.
 
 ## Timestamped Outline
 
-| Timestamp | Topic | Files / Views to Show |
+| Timestamp | Topic | Files / Views Shown |
 | --- | --- | --- |
-| `00:00 – 01:30` | Problem overview, constraints (≤4B params, no paid APIs, local RTX 4060 Ti), and repository layout | `README.md`, `PROCESS.md` |
-| `01:30 – 03:00` | Frozen 200 / 150 split manifest, prefix grouping (`nsjj*`), SHA-256 enforcement & unit tests | `data/split_manifest.json`, `src/split.py`, `tests/test_split.py` |
-| `03:00 – 04:30` | Data contracts, 6 chosen fields (and why `amount_due` was added after dev exploration), validator CLI | `DATA_CONTRACTS.md`, `artifacts/chosen_fields.json`, `schemas/`, `src/validate.py` |
-| `04:30 – 06:30` | Dev exploration & error analysis (216/240 missed baseline fields were readable in OCR!) | `notebooks/01_dev_exploration.py`, `notebooks/02_dev_error_analysis.py`, `reports/dev_error_analysis_summary.json` |
-| `06:30 – 08:30` | OCR baseline vs. improved extractor code & dev comparison (`+0.1209` Val F1 / `+0.1188` Joint F1) | `src/ocr_baseline.py`, `src/improved_extractor.py`, `reports/dev_baseline_metrics.json`, `reports/dev_improved_metrics.json` |
-| `08:30 – 11:00` | Label Studio workflow: config, import tasks, real review actions (`accept`, `edit_box`, `reject`, `add`), screenshots, and change log | `evidence/label_studio/label_config.xml`, `tasks_import.json`, `reviewed_export.json`, `review_changes.jsonl`, `screenshots/` |
-| `11:00 – 13:30` | Frozen commit `5977c05`, final 150-doc test results (`+0.1026` Val F1 / `+0.1378` Joint F1), disagreements, and honest trade-offs (`due_date`, `total_tax`) | `reports/TEST_COMPARISON.md`, `data/test/final/extractions.jsonl`, `reports/test_final_disagreements.jsonl` |
-| `13:30 – 15:00` | Coding-agent use, honest limitations, where proposals help vs. manual review, and next steps | `PROCESS.md`, `agent_traces/` (if exported) |
+| `00:00 – 01:15` | Introduction and repository overview (`src/`, `data/`, `evidence/`, `reports/`) | `cmul8-invoice-extraction/` explorer |
+| `01:15 – 02:45` | 6-field extraction pipeline (`invoice_number`, `invoice_date`, `due_date`, `total_amount`, `total_tax`, `amount_due`): OCR baseline vs. improved extractor & pre-scoring schema validation | `src/ocr_baseline.py`, `src/improved_extractor.py` |
+| `02:45 – 06:30` | Label Studio dev review: 6 screenshots (`fhfy0085` loaded & accept, `ffpm0094` reject, `fgwd0023` edit box, `fspb0030` edit value, `fmjb0108` add missed) and 16 validated change records (`12` accept, `2` edit_box, `1` reject, `1` add) across 5 reviewed tasks | `evidence/label_studio/screenshots/`, `reviewed_export.json`, `review_changes.jsonl` |
+| `06:30 – 07:45` | Step 8 pre-test solution freeze at commit `5977c05` (no code, rule, schema, or threshold changes after freeze) | `PROCESS.md` |
+| `07:45 – 09:45` | Step 9 held-out test comparison on 150 test docs (238 pages, 0 failed) committed at `b6777fe`: Value F1 `0.5431 → 0.6457` (`+0.1026`), Joint IoU ≥ 0.50 F1 `0.4510 → 0.5888` (`+0.1378`), and per-field breakdown including `due_date` trade-off | `reports/TEST_COMPARISON.md` |
+| `09:45 – 10:45` | Documentation, links, `ruff`/`pytest` status, and final commit overview | `README.md`, `evidence/DEMO.md` |
+| `10:45 – 12:03` | Wrap-up, future improvements (Label Studio inline text binding for newly added boxes, multi-line tax & `due_date` edge cases), and coding-agent use disclosure | `agent_traces/` |
+
+## Coding-Agent Use Disclosure
+
+- **Google Antigravity** assisted with code scaffolding, running validation/scoring commands, and drafting reports/logs.
+- **Manual work:** Label Studio human review, capturing the 6 review screenshots, freeze verification, and final review.
+- Redacted real session traces are committed under [agent_traces/](../agent_traces/README.md).
