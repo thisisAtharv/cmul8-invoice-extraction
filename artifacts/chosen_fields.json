@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "status": "initial_lock",
+  "chosen_fields": [
+    "invoice_number",
+    "invoice_date",
+    "due_date",
+    "total_amount",
+    "total_tax"
+  ],
+  "excluded_for_now": [
+    "amount_due",
+    "purchase_order_number"
+  ],
+  "inv_cdip_label_mapping": {
+    "Invoice_number": "invoice_number",
+    "Invoice_date": "invoice_date",
+    "Due_date": "due_date",
+    "Total_amount": "total_amount",
+    "Total_tax": "total_tax",
+    "amount_due": "amount_due",
+    "Purchase_order": "purchase_order_number"
+  },
+  "rationale": "Start with 5 core invoice fields that represent the minimum required by the assignment and cover the core identity, timing, and financial totals of an invoice. Keeping the initial scope at 5 fields enables cleaner error analysis, faster Label Studio review, and fewer edge cases. amount_due and purchase_order_number may be reconsidered only after inspecting the 200-document development split (never the test split).",
+  "date_locked": "2026-12-27"
+}
