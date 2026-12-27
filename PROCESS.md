@@ -89,6 +89,22 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
     - `wrong_box_only` (IoU < 0.50): 28 (`invoice_number` 12, `invoice_date` 9, `total_amount` 4, `due_date` 2, `amount_due` 1).
     - `spurious_fp`: 28 (`total_amount` 16, `total_tax` 5, `due_date` 3, `amount_due` 2, `invoice_number` 1, `invoice_date` 1).
 
+- Committed Step 6 (`716992d`).
+- Created and ran Jupytext error-analysis notebook `notebooks/02_dev_error_analysis.py` (dev split only; saved `reports/dev_error_analysis_summary.json`):
+  - **Crucial finding:** **216 / 240 (90.0%)** baseline `missed_fn` errors were actually readable inside RapidOCR's page-1 output (`in_ocr_rule_miss`): `invoice_number` 40/42, `invoice_date` 57/69, `due_date` 9/10, `total_amount` 59/63, `total_tax` 23/25, `amount_due` 28/31.
+  - Root causes identified: concatenated/OCR-typo keys (`INVOICEDATE`, `PAYMENIDUEDATE`, `TOTALARIOUNTDUE`, `Amgunt due`), missing integer dollar amounts (`$11,500`), narrow horizontal search for right-aligned totals, unkeyed `invoice_date` headers (13 `<NULL_KEY>` misses), and slight sub-box whitespace slop.
+- Built `src/improved_extractor.py` (`rapidocr_ppocrv4_improved_v1`) reusing the exact same RapidOCR (PP-OCRv4 ONNX) detections for a fair apples-to-apples comparison.
+- Ran on **all 200 dev docs (303 pages)** in **`0.82s`** (cached OCR; `attempted=200 completed=200 failed=0 proposals=1014`). Both JSONL outputs **VALID**.
+  - **Micro Value-Only:** `P=0.7443 R=0.7189 F1=0.7314` (`TP=486 FP=167 FN=190`) — **+0.1209 F1** vs baseline (`0.6105`)!
+  - **Micro Joint (Value + Page + IoU ≥ 0.50):** `P=0.6922 R=0.6686 F1=0.6802` (`TP=452 FP=201 FN=224`) — **+0.1188 F1** vs baseline (`0.5614`)!
+  - **Per-field deltas (Val F1 / Joint F1):**
+    - `invoice_number`: `0.6017 → 0.7177 (+0.1160)` | `0.5330 → 0.6544 (+0.1214)`
+    - `invoice_date`: `0.7037 → 0.8435 (+0.1398)` | `0.6481 → 0.8117 (+0.1636)`
+    - `due_date`: `0.5306 → 0.6909 (+0.1603)` | `0.4490 → 0.6545 (+0.2055)`
+    - `total_amount`: `0.5121 → 0.6381 (+0.1260)` | `0.4734 → 0.5603 (+0.0869)`
+    - `total_tax`: `0.4000 → 0.5169 (+0.1169)` | `0.4000 → 0.4494 (+0.0494)` *(precision dropped `0.6000 → 0.4694` while recall nearly doubled `0.3000 → 0.5750`)*
+    - `amount_due`: `0.6755 → 0.7791 (+0.1036)` | `0.6623 → 0.7558 (+0.0935)`
+
 ### Blockers
 - None currently.
 

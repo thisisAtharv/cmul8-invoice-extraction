@@ -1,0 +1,280 @@
+{
+  "split": "dev",
+  "recoverability": {
+    "invoice_number": {
+      "in_ocr_rule_miss": 40,
+      "ocr_box_overlap_misread": 2
+    },
+    "invoice_date": {
+      "in_ocr_rule_miss": 57,
+      "ocr_box_overlap_misread": 10,
+      "not_in_ocr": 2
+    },
+    "due_date": {
+      "in_ocr_rule_miss": 9,
+      "ocr_box_overlap_misread": 1
+    },
+    "total_amount": {
+      "in_ocr_rule_miss": 59,
+      "ocr_box_overlap_misread": 4
+    },
+    "total_tax": {
+      "in_ocr_rule_miss": 23,
+      "ocr_box_overlap_misread": 2
+    },
+    "amount_due": {
+      "in_ocr_rule_miss": 28,
+      "ocr_box_overlap_misread": 3
+    }
+  },
+  "top_missed_key_cues": {
+    "invoice_number": [
+      {
+        "cue": "INVOICE NO.:",
+        "count": 11
+      },
+      {
+        "cue": "INVOICE",
+        "count": 5
+      },
+      {
+        "cue": "INVOICE NUMBER",
+        "count": 5
+      },
+      {
+        "cue": "INVOICE:",
+        "count": 3
+      },
+      {
+        "cue": "NO.",
+        "count": 3
+      },
+      {
+        "cue": "INVOICE NO",
+        "count": 3
+      },
+      {
+        "cue": "NUMBER",
+        "count": 2
+      },
+      {
+        "cue": "INVOICE NO:",
+        "count": 2
+      },
+      {
+        "cue": "INVOICE NO.",
+        "count": 2
+      },
+      {
+        "cue": "NUMBER:",
+        "count": 2
+      },
+      {
+        "cue": "INVOICE#",
+        "count": 1
+      },
+      {
+        "cue": "NO.:",
+        "count": 1
+      }
+    ],
+    "invoice_date": [
+      {
+        "cue": "INVOICE DATE",
+        "count": 26
+      },
+      {
+        "cue": "DATE",
+        "count": 14
+      },
+      {
+        "cue": "<NULL_KEY>",
+        "count": 13
+      },
+      {
+        "cue": "INVOICE DATE:",
+        "count": 4
+      },
+      {
+        "cue": "DATE:",
+        "count": 3
+      },
+      {
+        "cue": "DATE OF INV:",
+        "count": 2
+      },
+      {
+        "cue": "INVOICE DATE (TAX POINT)",
+        "count": 1
+      },
+      {
+        "cue": "DATE :",
+        "count": 1
+      },
+      {
+        "cue": "DATE OF INVOICE",
+        "count": 1
+      },
+      {
+        "cue": "DATE..",
+        "count": 1
+      },
+      {
+        "cue": "DATED",
+        "count": 1
+      }
+    ],
+    "due_date": [
+      {
+        "cue": "TERMS NET: DUE",
+        "count": 3
+      },
+      {
+        "cue": "PAYMENT DUE DATE",
+        "count": 2
+      },
+      {
+        "cue": "DUE DATE",
+        "count": 2
+      },
+      {
+        "cue": "PAYMENT WAS DUE",
+        "count": 1
+      },
+      {
+        "cue": "DUE DATE:",
+        "count": 1
+      },
+      {
+        "cue": "DATE DUE",
+        "count": 1
+      }
+    ],
+    "total_amount": [
+      {
+        "cue": "AMOUNT",
+        "count": 12
+      },
+      {
+        "cue": "TOTAL",
+        "count": 7
+      },
+      {
+        "cue": "INVOICE TOTAL",
+        "count": 6
+      },
+      {
+        "cue": "<NULL_KEY>",
+        "count": 4
+      },
+      {
+        "cue": "PAY THIS AMOUNT",
+        "count": 4
+      },
+      {
+        "cue": "TOTAL INVOICE",
+        "count": 3
+      },
+      {
+        "cue": "TOTAL AMOUNT THIS INVOICE",
+        "count": 2
+      },
+      {
+        "cue": "PLEASE PAY THIS AMOUNT",
+        "count": 2
+      },
+      {
+        "cue": "AMOUNT:",
+        "count": 2
+      },
+      {
+        "cue": "TOTAL FOR CUSTOMER",
+        "count": 1
+      },
+      {
+        "cue": "****TOTAL GROSS",
+        "count": 1
+      },
+      {
+        "cue": "TOTAL FEE*",
+        "count": 1
+      }
+    ],
+    "total_tax": [
+      {
+        "cue": "SALES TAX",
+        "count": 10
+      },
+      {
+        "cue": "TAX",
+        "count": 10
+      },
+      {
+        "cue": "TAX:",
+        "count": 2
+      },
+      {
+        "cue": "<NULL_KEY>",
+        "count": 1
+      },
+      {
+        "cue": "TAX 1",
+        "count": 1
+      },
+      {
+        "cue": "LA SALES TAX",
+        "count": 1
+      }
+    ],
+    "amount_due": [
+      {
+        "cue": "TOTAL AMOUNT DUE",
+        "count": 9
+      },
+      {
+        "cue": "AMOUNT DUE",
+        "count": 5
+      },
+      {
+        "cue": "TOTAL AMOUNT DUE:",
+        "count": 3
+      },
+      {
+        "cue": "TOTAL DUE",
+        "count": 3
+      },
+      {
+        "cue": "TOTAL AMOUNT DUE UPON RECEIPT:",
+        "count": 2
+      },
+      {
+        "cue": "BALANCE",
+        "count": 2
+      },
+      {
+        "cue": "TOTAL DUE:",
+        "count": 1
+      },
+      {
+        "cue": "NET AMOUNT DUE",
+        "count": 1
+      },
+      {
+        "cue": "AMT DUE",
+        "count": 1
+      },
+      {
+        "cue": "TOTAL PRICE NOW DUE FOR PAYMENT",
+        "count": 1
+      },
+      {
+        "cue": "TOTAL BALANCE DUE:",
+        "count": 1
+      },
+      {
+        "cue": "BALANCE:",
+        "count": 1
+      }
+    ]
+  }
+}
