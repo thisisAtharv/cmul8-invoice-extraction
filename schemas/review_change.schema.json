@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-extraction.local/schemas/review_change.schema.json",
+  "title": "Review Change Record (JSONL line)",
+  "description": "Audit record linking a Label Studio reviewer action to the original proposal (if any), field, page, and before/after values and boxes.",
+  "type": "object",
+  "required": [
+    "change_id",
+    "task_id",
+    "proposal_id",
+    "doc_id",
+    "page",
+    "field",
+    "action",
+    "before",
+    "after"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "change_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": ["integer", "string"]
+    },
+    "proposal_id": {
+      "type": ["string", "null"],
+      "description": "Linked proposal ID, or null when action is 'add' (missed field added by reviewer)."
+    },
+    "doc_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "field": {
+      "type": "string",
+      "enum": [
+        "invoice_number",
+        "invoice_date",
+        "due_date",
+        "total_amount",
+        "total_tax"
+      ]
+    },
+    "action": {
+      "type": "string",
+      "enum": ["accept", "reject", "edit_value", "edit_box", "edit_both", "add"]
+    },
+    "before": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "value": { "type": ["string", "null"] },
+        "box": {
+          "type": ["array", "null"],
+          "prefixItems": [
+            { "type": "number", "minimum": 0 },
+            { "type": "number", "minimum": 0 },
+            { "type": "number", "minimum": 0 },
+            { "type": "number", "minimum": 0 }
+          ],
+          "minItems": 4,
+          "maxItems": 4,
+          "items": false
+        }
+      }
+    },
+    "after": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "value": { "type": ["string", "null"] },
+        "box": {
+          "type": ["array", "null"],
+          "prefixItems": [
+            { "type": "number", "minimum": 0 },
+            { "type": "number", "minimum": 0 },
+            { "type": "number", "minimum": 0 },
+            { "type": "number", "minimum": 0 }
+          ],
+          "minItems": 4,
+          "maxItems": 4,
+          "items": false
+        }
+      }
+    },
+    "note": {
+      "type": ["string", "null"]
+    },
+    "timestamp": {
+      "type": "string",
+      "description": "ISO-8601 timestamp when recorded."
+    }
+  }
+}

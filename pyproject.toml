@@ -3,9 +3,11 @@ name = "cmul8-invoice-extraction"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "httpx>=0.29.0",
     "jsonschema>=4.26.0",
     "pillow>=13.0.0",
     "pydantic>=2.14.4",
+    "pypdfium2>=5.16.1",
 ]
 
 [dependency-groups]

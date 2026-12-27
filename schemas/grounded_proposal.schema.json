@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-extraction.local/schemas/grounded_proposal.schema.json",
+  "title": "Grounded Proposal (JSONL line)",
+  "description": "Single occurrence-level field proposal grounded to a 1-indexed page and pixel bounding box [x1, y1, x2, y2].",
+  "type": "object",
+  "required": [
+    "proposal_id",
+    "doc_id",
+    "field",
+    "value",
+    "page",
+    "box",
+    "page_width",
+    "page_height",
+    "model_version"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "proposal_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Unique identifier for this proposal occurrence."
+    },
+    "doc_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "INV-CDIP document ID."
+    },
+    "field": {
+      "type": "string",
+      "enum": [
+        "invoice_number",
+        "invoice_date",
+        "due_date",
+        "total_amount",
+        "total_tax"
+      ],
+      "description": "Normalized target field name matching artifacts/chosen_fields.json."
+    },
+    "value": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Proposed field value (normalized or extracted string)."
+    },
+    "raw_value": {
+      "type": ["string", "null"],
+      "description": "Optional unnormalized text directly read from OCR/model."
+    },
+    "page": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "1-indexed page number within the PDF."
+    },
+    "box": {
+      "type": "array",
+      "description": "Bounding box [x1, y1, x2, y2] in page-image pixel coordinates (0 <= x1 < x2 <= page_width, 0 <= y1 < y2 <= page_height).",
+      "prefixItems": [
+        { "type": "number", "minimum": 0 },
+        { "type": "number", "minimum": 0 },
+        { "type": "number", "minimum": 0 },
+        { "type": "number", "minimum": 0 }
+      ],
+      "minItems": 4,
+      "maxItems": 4,
+      "items": false
+    },
+    "page_width": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Rendered page image width in pixels."
+    },
+    "page_height": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Rendered page image height in pixels."
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Identifier of the model or rule version that generated this proposal."
+    },
+    "confidence": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Optional confidence score in [0, 1]."
+    },
+    "selected": {
+      "type": "boolean",
+      "description": "Optional flag indicating whether this occurrence was selected as the document-level value."
+    }
+  }
+}

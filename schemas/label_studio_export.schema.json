@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-extraction.local/schemas/label_studio_export.schema.json",
+  "title": "Label Studio Reviewed Export Task",
+  "description": "Reviewed task exported from Label Studio containing human annotations.",
+  "type": "object",
+  "required": ["id", "data", "annotations"],
+  "additionalProperties": true,
+  "properties": {
+    "id": { "type": ["integer", "string"] },
+    "data": {
+      "type": "object",
+      "required": ["doc_id", "page", "image"],
+      "additionalProperties": true,
+      "properties": {
+        "doc_id": { "type": "string", "minLength": 1 },
+        "page": { "type": "integer", "minimum": 1 },
+        "image": { "type": "string", "minLength": 1 }
+      }
+    },
+    "annotations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "result"],
+        "additionalProperties": true,
+        "properties": {
+          "id": { "type": ["integer", "string"] },
+          "was_cancelled": { "type": "boolean" },
+          "created_at": { "type": "string" },
+          "updated_at": { "type": "string" },
+          "result": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["from_name", "to_name", "type", "value"],
+              "additionalProperties": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

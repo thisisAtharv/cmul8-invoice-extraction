@@ -39,6 +39,21 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
   - `file_sha256`: `ba515a61eef5d37428e0af908ac95f9d012602e2838a60825198cc3a2494b19f`
 - Added `tests/test_split.py` (6/6 passing) and verified with `ruff`.
 
+- Created JSON Schemas under `schemas/` (`extraction_record`, `grounded_proposal`, `label_studio_task`, `label_studio_export`, `review_change`), `DATA_CONTRACTS.md`, `src/validate.py`, and `tests/test_contracts.py`.
+- Installed `httpx` and `pypdfium2` via `uv`.
+- Implemented `src/download_pdfs.py` (downloads PDFs to gitignored `data/raw/`, renders all pages via `pypdfium2` to gitignored `data/rendered/`, checks page 1 dims against `image_dims` without reading field values, logs every attempt to `data/raw/download_log.jsonl`).
+- All 11 unit tests pass (`pytest -v`) and `ruff check src tests` is clean.
+- Ran 5-doc dev-split smoke test (`ffpm0094`, `ffyb0108`, `fgwd0023`, `fhfy0085`, `fjmp0115`):
+  - **Result:** `attempted=5 ok=0 failed=5 dims_match=0/0`
+  - **Error on all 5:** `ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)` (likely caused by local system clock `2026-12-27` exceeding the server TLS certificate expiry; TLS verification was intentionally **not** disabled).
+- Probed alternate official UCSF IDL endpoints (with SSL verification strictly enabled and without modifying the system clock):
+  - `http://download.industrydocuments.ucsf.edu/...`: HTTP 403
+  - `https://www.industrydocuments.ucsf.edu/docs/<id>`: HTTP 200 (HTML viewer page)
+  - `https://ucsf-idl-dataset.s3.amazonaws.com/{a}/{b}/{c}/{d}/{id}/{id}.pdf` (official AWS Open Data mirror): **HTTP 200, `application/pdf`**
+- Updated `src/download_pdfs.py` to use `https://ucsf-idl-dataset.s3.amazonaws.com` and re-ran the 5-doc dev smoke test:
+  - **Result:** `attempted=5 ok=5 failed=0 dims_match=5/5` (all 5 rendered page-1 PNGs at 200 DPI match INV-CDIP `image_dims` pixel-for-pixel, including 7-page doc `fjmp0115`).
+- Started polite bulk download (`--split all --delay 0.25`) into gitignored `data/raw/` and `data/rendered/`.
+
 ### Blockers
 - `tesseract` and `pdftoppm` are not currently on PATH (Python alternatives such as `pypdfium2`/`pymupdf` and local OCR engines will be evaluated during setup).
 - Raw PDF acquisition from UCSF Industry Documents Library is pending.

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cmul8-invoice-extraction.local/schemas/extraction_record.schema.json",
+  "title": "Extraction Record (JSONL line)",
+  "description": "One document-level invoice extraction record per PDF. Stored as JSONL (one JSON object per line, never wrapped in an array).",
+  "type": "object",
+  "required": ["id", "filename", "fileurl", "fields"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "INV-CDIP document ID (e.g. 'ffcy0002')."
+    },
+    "filename": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\.pdf$",
+      "description": "PDF filename (e.g. 'ffcy0002.pdf')."
+    },
+    "fileurl": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "description": "Source URL for the document (UCSF Industry Documents Library)."
+    },
+    "fields": {
+      "type": "object",
+      "description": "Every chosen field must be present with a normalized string value or null when nothing is extracted.",
+      "required": [
+        "invoice_number",
+        "invoice_date",
+        "due_date",
+        "total_amount",
+        "total_tax"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "invoice_number": { "type": ["string", "null"] },
+        "invoice_date": { "type": ["string", "null"] },
+        "due_date": { "type": ["string", "null"] },
+        "total_amount": { "type": ["string", "null"] },
+        "total_tax": { "type": ["string", "null"] }
+      }
+    },
+    "status": {
+      "type": "string",
+      "enum": ["ok", "failed"],
+      "description": "Optional processing status; retain failed records and log their error."
+    },
+    "error": {
+      "type": ["string", "null"],
+      "description": "Optional error message when status is 'failed'."
+    },
+    "page_count": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Optional number of pages processed for this PDF."
+    },
+    "model_version": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Optional pipeline/model version identifier."
+    }
+  }
+}
