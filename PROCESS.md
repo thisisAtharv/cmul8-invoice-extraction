@@ -52,13 +52,14 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
   - `https://ucsf-idl-dataset.s3.amazonaws.com/{a}/{b}/{c}/{d}/{id}/{id}.pdf` (official AWS Open Data mirror): **HTTP 200, `application/pdf`**
 - Updated `src/download_pdfs.py` to use `https://ucsf-idl-dataset.s3.amazonaws.com` and re-ran the 5-doc dev smoke test:
   - **Result:** `attempted=5 ok=5 failed=0 dims_match=5/5` (all 5 rendered page-1 PNGs at 200 DPI match INV-CDIP `image_dims` pixel-for-pixel, including 7-page doc `fjmp0115`).
-- Started polite bulk download (`--split all --delay 0.25`) into gitignored `data/raw/` and `data/rendered/`.
+- Completed bulk download & rendering of all 350 PDFs into gitignored `data/raw/` and `data/rendered/` (3m56s, SSL strictly verified):
+  - **Result:** `attempted=350 ok=350 failed=0`
+  - **Total pages rendered:** `541` (`74` multi-page documents)
+  - **Dimension check (page 1 vs INV-CDIP `image_dims`):** `290/350` exact match; remaining `60/350` differ by **at most 1 pixel** (rounding difference between `pypdfium2` and `poppler` at 200 DPI).
 
 ### Blockers
-- `tesseract` and `pdftoppm` are not currently on PATH (Python alternatives such as `pypdfium2`/`pymupdf` and local OCR engines will be evaluated during setup).
-- Raw PDF acquisition from UCSF Industry Documents Library is pending.
+- None currently.
 
 ### Next Steps
-- Build and freeze `data/split_manifest.json` with SHA-256 hash and `tests/test_split.py`.
-- Commit clean initial repository state.
-- Proceed to Step 3: Data Contracts (`DATA_CONTRACTS.md`, JSON Schemas, validator CLI + tests) and Step 4: PDF acquisition.
+- **Step 5:** Explore the **200 development documents only** in a Jupytext percent-format script (`notebooks/01_dev_exploration.py`): check field coverage for all 7 INV-CDIP labels (to confirm our 5 core fields), date/amount patterns, repeated values, multi-page invoices, and scan quality.
+- **Step 6:** Install a local OCR engine (no paid APIs) and build the OCR baseline + evaluation/scoring module (`src/evaluate.py`).
