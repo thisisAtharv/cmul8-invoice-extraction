@@ -1,0 +1,19 @@
+# Coding-Agent Traces
+
+Actual exported coding-agent session JSONL from the development of this project (planning, implementation, debugging, dev exploration, Label Studio setup, solution freeze, and held-out test evaluation).
+
+## Files
+
+- [session_01_antigravity.jsonl](session_01_antigravity.jsonl) — 229 JSONL records (`353 KB`), preserving step index, source, type, status, timestamps (`created_at`), prompts, responses, and tool calls/results exported from Google Antigravity.
+
+## Secret Scan & Redactions
+
+Automated scan performed prior to committing:
+- AWS keys (`AKIA...`): `0` matches
+- GitHub tokens (`ghp_...` / `gho_...` / `ghu_...` / `ghs_...` / `ghr_...`): `0` matches
+- OpenAI keys (`sk-...`): `0` matches
+- Google API keys (`AIza...`): `0` matches
+- Bearer tokens: `0` matches
+- Emails: `1` match — `mingfei.gao@salesforce.com` (public contact email quoted from the INV-CDIP dataset's own `README.md`; kept as public reference).
+- **Redacted:** `7` occurrences of the local Windows user directory name (`C:\Users\Administrator` → `C:\Users\<REDACTED_USER>`).
+- Every line was validated as parseable JSON both before and after redaction.

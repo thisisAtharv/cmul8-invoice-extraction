@@ -58,6 +58,7 @@ Locked in [artifacts/chosen_fields.json](artifacts/chosen_fields.json):
   - Reviewed export & change log: [evidence/label_studio/reviewed_export.json](evidence/label_studio/reviewed_export.json) · [evidence/label_studio/review_changes.jsonl](evidence/label_studio/review_changes.jsonl) (`accept: 12`, `edit_box: 2`, `reject: 1`, `add: 1`)
   - Screenshots (6 captioned PNGs): [evidence/label_studio/screenshots/](evidence/label_studio/screenshots/)
 - **Demo outline & recording link:** [evidence/DEMO.md](evidence/DEMO.md)
+- **Coding-agent traces (redacted JSONL):** [agent_traces/README.md](agent_traces/README.md) · [agent_traces/session_01_antigravity.jsonl](agent_traces/session_01_antigravity.jsonl)
 
 ---
 
