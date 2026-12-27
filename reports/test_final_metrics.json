@@ -1,0 +1,229 @@
+{
+  "split": "test",
+  "manifest_file_sha256": "ba515a61eef5d37428e0af908ac95f9d012602e2838a60825198cc3a2494b19f",
+  "manifest_content_sha256": "8b5df778abef3134b24eec0ce14ed341bd795160984150b3f86a939d15d29b47",
+  "extractions_path": "data\\test\\final\\extractions.jsonl",
+  "proposals_path": "data\\test\\final\\proposals.jsonl",
+  "iou_threshold": 0.5,
+  "doc_counts": {
+    "split_total": 150,
+    "attempted": 150,
+    "completed": 150,
+    "failed": 0,
+    "scored": 150
+  },
+  "micro_average": {
+    "value_only": {
+      "tp": 318,
+      "fp": 165,
+      "fn": 184,
+      "precision": 0.6584,
+      "recall": 0.6335,
+      "f1": 0.6457
+    },
+    "joint_value_and_box": {
+      "tp": 290,
+      "fp": 193,
+      "fn": 212,
+      "precision": 0.6004,
+      "recall": 0.5777,
+      "f1": 0.5888
+    }
+  },
+  "per_field": {
+    "invoice_number": {
+      "support": 142,
+      "value_only": {
+        "tp": 76,
+        "fp": 63,
+        "fn": 66,
+        "tn": 1,
+        "support": 142,
+        "precision": 0.5468,
+        "recall": 0.5352,
+        "f1": 0.5409
+      },
+      "joint_value_and_box": {
+        "tp": 68,
+        "fp": 71,
+        "fn": 74,
+        "tn": 1,
+        "support": 142,
+        "precision": 0.4892,
+        "recall": 0.4789,
+        "f1": 0.484
+      },
+      "failure_modes": {
+        "missed_fn": 10,
+        "correct_joint": 68,
+        "wrong_box_only": 8,
+        "correct_absent": 1,
+        "wrong_value": 47,
+        "near_miss_ocr": 9,
+        "spurious_fp": 7
+      }
+    },
+    "invoice_date": {
+      "support": 147,
+      "value_only": {
+        "tp": 117,
+        "fp": 19,
+        "fn": 30,
+        "tn": 3,
+        "support": 147,
+        "precision": 0.8603,
+        "recall": 0.7959,
+        "f1": 0.8269
+      },
+      "joint_value_and_box": {
+        "tp": 108,
+        "fp": 28,
+        "fn": 39,
+        "tn": 3,
+        "support": 147,
+        "precision": 0.7941,
+        "recall": 0.7347,
+        "f1": 0.7633
+      },
+      "failure_modes": {
+        "correct_joint": 108,
+        "wrong_box_only": 9,
+        "wrong_field_selection": 4,
+        "spurious_fp": 1,
+        "missed_fn": 11,
+        "near_miss_ocr": 11,
+        "correct_absent": 3,
+        "wrong_value": 3
+      }
+    },
+    "due_date": {
+      "support": 27,
+      "value_only": {
+        "tp": 15,
+        "fp": 4,
+        "fn": 12,
+        "tn": 123,
+        "support": 27,
+        "precision": 0.7895,
+        "recall": 0.5556,
+        "f1": 0.6522
+      },
+      "joint_value_and_box": {
+        "tp": 14,
+        "fp": 5,
+        "fn": 13,
+        "tn": 123,
+        "support": 27,
+        "precision": 0.7368,
+        "recall": 0.5185,
+        "f1": 0.6087
+      },
+      "failure_modes": {
+        "correct_absent": 123,
+        "correct_joint": 14,
+        "missed_fn": 8,
+        "wrong_field_selection": 2,
+        "wrong_value": 2,
+        "wrong_box_only": 1
+      }
+    },
+    "total_amount": {
+      "support": 96,
+      "value_only": {
+        "tp": 55,
+        "fp": 35,
+        "fn": 41,
+        "tn": 31,
+        "support": 96,
+        "precision": 0.6111,
+        "recall": 0.5729,
+        "f1": 0.5914
+      },
+      "joint_value_and_box": {
+        "tp": 48,
+        "fp": 42,
+        "fn": 48,
+        "tn": 31,
+        "support": 96,
+        "precision": 0.5333,
+        "recall": 0.5,
+        "f1": 0.5161
+      },
+      "failure_modes": {
+        "spurious_fp": 23,
+        "correct_absent": 31,
+        "wrong_box_only": 7,
+        "wrong_value": 8,
+        "correct_joint": 48,
+        "missed_fn": 29,
+        "wrong_field_selection": 1,
+        "near_miss_ocr": 3
+      }
+    },
+    "total_tax": {
+      "support": 33,
+      "value_only": {
+        "tp": 15,
+        "fp": 28,
+        "fn": 18,
+        "tn": 104,
+        "support": 33,
+        "precision": 0.3488,
+        "recall": 0.4545,
+        "f1": 0.3947
+      },
+      "joint_value_and_box": {
+        "tp": 14,
+        "fp": 29,
+        "fn": 19,
+        "tn": 104,
+        "support": 33,
+        "precision": 0.3256,
+        "recall": 0.4242,
+        "f1": 0.3684
+      },
+      "failure_modes": {
+        "correct_absent": 104,
+        "spurious_fp": 13,
+        "wrong_value": 8,
+        "correct_joint": 14,
+        "wrong_field_selection": 4,
+        "near_miss_ocr": 3,
+        "missed_fn": 3,
+        "wrong_box_only": 1
+      }
+    },
+    "amount_due": {
+      "support": 57,
+      "value_only": {
+        "tp": 40,
+        "fp": 16,
+        "fn": 17,
+        "tn": 86,
+        "support": 57,
+        "precision": 0.7143,
+        "recall": 0.7018,
+        "f1": 0.708
+      },
+      "joint_value_and_box": {
+        "tp": 38,
+        "fp": 18,
+        "fn": 19,
+        "tn": 86,
+        "support": 57,
+        "precision": 0.6786,
+        "recall": 0.6667,
+        "f1": 0.6726
+      },
+      "failure_modes": {
+        "missed_fn": 8,
+        "correct_joint": 38,
+        "correct_absent": 86,
+        "near_miss_ocr": 5,
+        "wrong_value": 4,
+        "spurious_fp": 7,
+        "wrong_box_only": 2
+      }
+    }
+  }
+}

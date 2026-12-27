@@ -1,0 +1,10 @@
+{
+  "model_version": "rapidocr_ppocrv4_improved_v1",
+  "split": "test",
+  "attempted": 150,
+  "completed": 150,
+  "failed": 0,
+  "total_pages": 238,
+  "total_proposals": 791,
+  "elapsed_seconds": 0.61
+}

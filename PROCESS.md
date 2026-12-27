@@ -114,11 +114,23 @@ Daily engineering log for the CMUL8 AI Engineer Assignment (Invoice Understandin
   - Completed human review in Label Studio UI on 5 tasks (`reviewed_export.json`, **VALID**) and generated `evidence/label_studio/review_changes.jsonl` (**16 audit records, VALID**):
     - Reviewer actions: `accept: 12`, `edit_box: 2`, `reject: 1`, `add: 1`
     - 6 captioned screenshots saved under `evidence/label_studio/screenshots/` (`01_fhfy0085_proposals_loaded.png`, `02_fhfy0085_accept.png`, `03_ffpm0094_reject.png`, `04_fgwd0023_edit_box.png`, `05_fspb0030_edit_value.png`, `06_fmjb0108_add_missed.png`).
-  - **Solution freeze:** This commit freezes all extraction code, chosen fields (6 fields), model versions, rules, normalization, and scoring code *before* running any command on the 150-document test split.
+  - **Solution freeze:** Commit **`5977c05`** (`5977c051f72a1cfadeb001c2654690d37ed7a2b4`) freezes all extraction code, chosen fields (6 fields), model versions, rules, normalization, and scoring code *before* running any command on the 150-document test split.
+- Ran **Step 9 final held-out test evaluation (150 test docs, 238 pages, frozen commit `5977c05`)**:
+  - Saved raw predictions first (`data/test/baseline/` and `data/test/final/`) and validated all 4 JSONL files (`VALID`) *before* scoring.
+  - Runtime: baseline `868.46s` (238 pages OCR'd + cached), final `0.61s` (reusing cache). Both `150/150` completed, `0` failed, `0 MiB` GPU memory (CPU).
+  - **Baseline (`rapidocr_ppocrv4_rules_v1`):**
+    - Micro Value-Only: `P=0.6667 R=0.4582 F1=0.5431` (`TP=230 FP=115 FN=272`)
+    - Micro Joint IoU ≥ 0.50: `P=0.5536 R=0.3805 F1=0.4510` (`TP=191 FP=154 FN=311`)
+  - **Final (`rapidocr_ppocrv4_improved_v1`):**
+    - Micro Value-Only: `P=0.6584 R=0.6335 F1=0.6457` (`TP=318 FP=165 FN=184`) — **`+0.1026 F1` (+88 TP)**
+    - Micro Joint IoU ≥ 0.50: `P=0.6004 R=0.5777 F1=0.5888` (`TP=290 FP=193 FN=212`) — **`+0.1378 F1` (+99 TP)**
+  - Wrote `reports/TEST_COMPARISON.md`, `evidence/DEMO.md`, and updated `README.md` with links to all deliverables.
+  - Zero code/rule/threshold changes made after commit `5977c05`.
 
 ### Blockers
-- None currently.
+- None. Only remaining manual step for final submission is recording the 15-minute Zoom walkthrough and pasting the link into `evidence/DEMO.md` (and pushing to a public GitHub repo).
 
 ### Next Steps
-- **Step 5:** Explore the **200 development documents only** in a Jupytext percent-format script (`notebooks/01_dev_exploration.py`): check field coverage for all 7 INV-CDIP labels (to confirm our 5 core fields), date/amount patterns, repeated values, multi-page invoices, and scan quality.
-- **Step 6:** Install a local OCR engine (no paid APIs) and build the OCR baseline + evaluation/scoring module (`src/evaluate.py`).
+- Record 15-minute Zoom demo (camera + screen visible, unscripted) and add link to `evidence/DEMO.md`.
+- Export actual coding-agent session JSONL trace(s) to `agent_traces/` (redacted) if submitting agent traces.
+- Push repository to public GitHub (confirming no raw PDFs/images or credentials are included).
